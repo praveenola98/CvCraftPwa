@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline — CVCraft Pro</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0a0d;
+    color: #ede9e1;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 24px;
+  }
+  .wrap { max-width: 320px; }
+
+  svg.icon { width: 72px; height: 72px; margin: 0 auto 24px; display: block; opacity: 0.7; }
+
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, #c8a96e, #f5e0a0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+  }
+  p { font-size: 14px; color: #6b6775; line-height: 1.7; margin-bottom: 32px; }
+
+  .btn {
+    display: inline-block;
+    padding: 12px 32px;
+    border: 1.5px solid #c8a96e;
+    color: #c8a96e;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    background: transparent;
+    transition: background 0.2s;
+  }
+  .btn:hover { background: rgba(200,169,110,0.1); }
+
+  .tip {
+    margin-top: 32px;
+    padding: 14px 16px;
+    background: rgba(200,169,110,0.07);
+    border: 1px solid rgba(200,169,110,0.2);
+    border-radius: 8px;
+    font-size: 12px;
+    color: #6b6775;
+    line-height: 1.6;
+  }
+  .tip strong { color: #c8a96e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- No wifi icon -->
+  <svg class="icon" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="36" cy="36" r="34" stroke="#c8a96e" stroke-width="1.5" opacity="0.3"/>
+    <path d="M18 28 C24 22 30 19 36 19 C42 19 48 22 54 28" stroke="#c8a96e" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.4"/>
+    <path d="M24 34 C28 30 32 28 36 28 C40 28 44 30 48 34" stroke="#c8a96e" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+    <path d="M30 40 C32 38 34 37 36 37 C38 37 40 38 42 40" stroke="#c8a96e" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <circle cx="36" cy="48" r="3" fill="#c8a96e"/>
+    <!-- X mark -->
+    <line x1="14" y1="14" x2="58" y2="58" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  </svg>
+
+  <h1>You're Offline</h1>
+  <p>Internet connection nahi mil rahi. Kuch cached pages available hain — baaki ke liye internet connect karo.</p>
+
+  <button class="btn" onclick="window.location.reload()">Retry Connection</button>
+
+  <div class="tip">
+    <strong>Tip:</strong> CVCraft Pro install karne ke baad builder page offline bhi kaam karta hai — pehle ek baar open karo.
+  </div>
+</div>
+</body>
+</html>

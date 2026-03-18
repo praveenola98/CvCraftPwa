@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CVCraft Pro</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0a0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+
+  .splash {
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Gold SVG Logo */
+  .logo-svg {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 28px;
+    filter: drop-shadow(0 0 24px rgba(200,169,110,0.35));
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { filter: drop-shadow(0 0 18px rgba(200,169,110,0.3)); }
+    50%       { filter: drop-shadow(0 0 36px rgba(200,169,110,0.6)); }
+  }
+
+  .brand-name {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #c8a96e, #f5e0a0, #8b6914);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 6px;
+  }
+
+  .tagline {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #6b6060;
+    text-transform: uppercase;
+    margin-bottom: 48px;
+  }
+
+  /* Loading bar */
+  .loader-track {
+    width: 180px;
+    height: 2px;
+    background: rgba(200,169,110,0.15);
+    border-radius: 2px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  .loader-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #8b6914, #c8a96e, #f5e0a0);
+    border-radius: 2px;
+    animation: load 1.8s ease-in-out forwards;
+  }
+
+  @keyframes load {
+    0%   { width: 0%; }
+    60%  { width: 80%; }
+    100% { width: 100%; }
+  }
+
+  .version {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #3a3a3a;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+<div class="splash">
+
+  <!-- CVCraft Pro Gold Logo (SVG recreation) -->
+  <svg class="logo-svg" viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%"   stop-color="#8b6914"/>
+        <stop offset="40%"  stop-color="#c8a96e"/>
+        <stop offset="70%"  stop-color="#f5e0a0"/>
+        <stop offset="100%" stop-color="#c8a96e"/>
+      </linearGradient>
+      <linearGradient id="gold2" x1="100%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%"   stop-color="#f5e0a0"/>
+        <stop offset="100%" stop-color="#8b6914"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Outer square frame -->
+    <rect x="18" y="22" width="88" height="88" rx="10" ry="10"
+          fill="none" stroke="url(#gold1)" stroke-width="3.5" opacity="0.9"/>
+
+    <!-- Inner decorative lines (document lines) -->
+    <line x1="32" y1="72" x2="82" y2="72" stroke="url(#gold2)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    <line x1="32" y1="82" x2="70" y2="82" stroke="url(#gold2)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Feather quill body -->
+    <path d="M62 28 C62 28 30 55 36 90" fill="none" stroke="url(#gold1)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Feather barbs left -->
+    <path d="M62 28 C55 35 40 50 36 90" fill="url(#gold1)" opacity="0.5"/>
+    <path d="M62 28 C58 38 45 55 36 90 C42 75 50 60 56 48 Z" fill="url(#gold1)" opacity="0.8"/>
+
+    <!-- Pen nib tip -->
+    <path d="M36 90 L30 98 L40 94 Z" fill="url(#gold1)"/>
+
+    <!-- Arrow (career growth) -->
+    <path d="M58 68 L90 38" stroke="url(#gold1)" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M90 38 L78 38 M90 38 L90 50" stroke="url(#gold1)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Center shine dot -->
+    <circle cx="65" cy="65" r="3" fill="#f5e0a0" opacity="0.6"/>
+  </svg>
+
+  <div class="brand-name">CVCraft Pro</div>
+  <div class="tagline">Career. Refined.</div>
+
+  <div class="loader-track">
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<div class="version">v1.0 · Free Forever</div>
+
+<script>
+  // Auto redirect after loading animation
+  setTimeout(() => {
+    window.location.href = 'index.html';
+  }, 2000);
+</script>
+</body>
+</html>

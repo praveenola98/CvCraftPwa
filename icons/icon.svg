@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#0a0a0d"/>
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="40%" stop-color="#c8a96e"/>
+      <stop offset="70%" stop-color="#f5e0a0"/>
+      <stop offset="100%" stop-color="#c8a96e"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5e0a0"/>
+      <stop offset="100%" stop-color="#8b6914"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer frame -->
+  <rect x="80" y="90" width="340" height="340" rx="40" fill="none" stroke="url(#g1)" stroke-width="14" opacity="0.9"/>
+  <!-- Document lines -->
+  <line x1="130" y1="295" x2="320" y2="295" stroke="url(#g2)" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <line x1="130" y1="335" x2="270" y2="335" stroke="url(#g2)" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  <!-- Feather quill -->
+  <path d="M248 108 C248 108 120 215 144 360" fill="none" stroke="url(#g1)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M248 108 C225 150 170 220 144 360 C165 300 200 240 222 192 Z" fill="url(#g1)" opacity="0.8"/>
+  <!-- Nib tip -->
+  <path d="M144 360 L118 392 L160 375 Z" fill="url(#g1)"/>
+  <!-- Arrow -->
+  <path d="M228 270 L360 150" stroke="url(#g1)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M360 150 L310 150 M360 150 L360 200" stroke="url(#g1)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

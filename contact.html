@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — CVCraft Pro | Get Help, Report Issues & Suggestions</title>
+<meta name="description" content="Contact the CVCraft Pro team for support, template requests, bug reports or advertising inquiries. We respond within 24 hours.">
+<meta name="keywords" content="contact cvcraft pro, cv builder support, resume builder help">
+<meta name="robots" content="index, follow">
+<meta name="author" content="CVCraft Pro">
+<link rel="canonical" href="https://www.yourcvcraft.com/contact.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Contact Us — CVCraft Pro | Support & Inquiries">
+<meta property="og:description" content="Contact CVCraft Pro for support, template requests, bug reports or advertising inquiries. We respond within 24 hours.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.yourcvcraft.com/contact.html">
+<meta property="og:image" content="https://www.yourcvcraft.com/og-image.png">
+<meta property="og:site_name" content="CVCraft Pro">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contact CVCraft Pro">
+<meta name="twitter:description" content="Get support, request templates or report issues. We respond within 24 hours.">
+
+<!-- Schema: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yourcvcraft.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.yourcvcraft.com/contact.html" }
+  ]
+}
+</script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c8a96e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CVCraft Pro">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="apple-touch-startup-image" href="icons/icon-512.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">CVCRAFT PRO</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="builder.html">CV Builder</a></li>
+      <li><a href="tips.html">CV Tips</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="builder.html" class="nav-cta">Build Free CV →</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mob-menu" id="mob-menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="builder.html">📄 CV Builder</a>
+    <a href="tips.html">💡 CV Tips</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="contact.html">✉️ Contact</a>
+  </div>
+</nav>
+
+<div class="section">
+  <div class="container" style="max-width:960px;">
+    <div class="sec-title">
+      <h2>Get in <span>Touch</span></h2>
+      <p>Have a question, suggestion, or feedback? We'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Info -->
+      <div>
+        <h3 style="font-size:18px;font-weight:700;margin-bottom:20px;">Contact Information</h3>
+        <div class="contact-item">
+          <div class="c-icon">📧</div>
+          <div class="c-icon-text"><h4>Email Us</h4><p>support@yourcvcraft.com<br>We reply within 24 hours</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">💬</div>
+          <div class="c-icon-text"><h4>Feedback & Suggestions</h4><p>Want a new template? Found a bug?<br>Tell us and we'll fix it fast.</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">🤝</div>
+          <div class="c-icon-text"><h4>Partnerships & Advertising</h4><p>Interested in advertising?<br>Contact us for our media kit.</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">⚡</div>
+          <div class="c-icon-text"><h4>Response Time</h4><p>We respond to all queries<br>within 24–48 hours.</p></div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="form-box">
+        <h3>Send Us a Message</h3>
+        <div class="fg"><label>Your Name *</label><input id="cf-name" type="text" placeholder="Rahul Sharma"></div>
+        <div class="fg"><label>Email Address *</label><input id="cf-email" type="email" placeholder="rahul@email.com"></div>
+        <div class="fg"><label>Subject</label>
+          <select id="cf-subject">
+            <option>General Query</option>
+            <option>Template Request</option>
+            <option>Bug Report</option>
+            <option>Partnership / Advertising</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Message *</label><textarea id="cf-msg" placeholder="Write your message here..."></textarea></div>
+        <button class="submit-btn" onclick="sendMsg()">Send Message →</button>
+        <div class="success-msg" id="cf-ok">✅ Message sent! We'll get back to you within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="f-brand"><span class="f-logo">CVCRAFT PRO</span><p>Free professional CV builder with 120+ templates. No login, no cost, no compromise.</p></div>
+    <div class="f-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="builder.html">CV Builder</a></li><li><a href="tips.html">CV Tips</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="f-col"><h4>Templates</h4><ul><li><a href="builder.html">Classic CV</a></li><li><a href="builder.html">Fresher CV</a></li><li><a href="builder.html">Medical CV</a></li><li><a href="builder.html">Govt CV</a></li></ul></div>
+    <div class="f-col"><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+  </div>
+  <div class="f-bottom"><p>© 2025 CVCraft Pro. All rights reserved.</p><div class="f-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
+</footer>
+
+<script src="nav-footer.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js")
+      .then(reg => console.log("CVCraft PWA ready:", reg.scope))
+      .catch(err => console.log("SW error:", err));
+  });
+}
+</script>
+</body>
+</html>

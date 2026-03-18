@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free CV Builder Tool — CVCraft Pro | 120+ Templates, Live Preview</title>
+<meta name="description" content="Build your professional CV free online. Choose from 120+ templates, fill details, see live preview and download A4 PDF instantly. No login required.">
+<meta name="keywords" content="free CV builder, online resume maker, CV builder tool, ATS resume builder, professional CV creator, PDF resume download">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="CVCraft Pro">
+<link rel="canonical" href="https://www.yourcvcraft.com/builder.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Free CV Builder Tool — CVCraft Pro | 120+ Templates, Live Preview">
+<meta property="og:description" content="Build your professional CV free. 120+ templates, live preview, instant PDF download. No login needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.yourcvcraft.com/builder.html">
+<meta property="og:image" content="https://www.yourcvcraft.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="CVCraft Pro">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free CV Builder — 120+ Templates | CVCraft Pro">
+<meta name="twitter:description" content="Create your professional CV for free. Live preview + instant PDF download. No login required.">
+<meta name="twitter:image" content="https://www.yourcvcraft.com/og-image.png">
+
+<!-- Schema: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yourcvcraft.com/" },
+    { "@type": "ListItem", "position": 2, "name": "CV Builder", "item": "https://www.yourcvcraft.com/builder.html" }
+  ]
+}
+</script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c8a96e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CVCraft Pro">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="apple-touch-startup-image" href="icons/icon-512.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.builder-wrap{width:100%;height:calc(100vh - 62px);overflow:hidden;}
+.builder-wrap iframe{width:100%;height:100%;border:none;display:block;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">CVCRAFT PRO</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="builder.html">CV Builder</a></li>
+      <li><a href="tips.html">CV Tips</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="builder.html" class="nav-cta">Build Free CV →</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mob-menu" id="mob-menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="builder.html">📄 CV Builder</a>
+    <a href="tips.html">💡 CV Tips</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="contact.html">✉️ Contact</a>
+  </div>
+</nav>
+
+<div class="builder-wrap">
+  <iframe src="cvcraft.html" title="CVCraft Pro — Free CV Builder" allowfullscreen></iframe>
+</div>
+
+<script src="nav-footer.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js")
+      .then(reg => console.log("CVCraft PWA ready:", reg.scope))
+      .catch(err => console.log("SW error:", err));
+  });
+}
+</script>
+</body>
+</html>
